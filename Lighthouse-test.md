@@ -17,9 +17,21 @@ Oplossing: Alt-tekst toevoegen aan alle afbeeldingen.
 
 -> Screen reader test: De website heeft een ingevouwde screen reader. Deze werkte goed.
 
--> Interactieve elements test
+-> Interactieve elements test:
+
+  - Alle knoppen, links en andere interactieve elementen zijn duidelijk zichtbaar en reageren zoals verwacht.
+
+  - De tekst op knoppen is duidelijk en beschrijvend, waardoor gebruikers gemakkelijk kunnen begrijpen wat er gebeurt als ze op een knop klikken.
+
+  - Er zijn geen verborgen interactieve elementen die moeilijk te vinden zijn voor gebruikers.
 
 -> Headings and landmark test
+
+  - De koppen (h1, h2, h3, etc.) zijn logisch gestructureerd en geven de hiërarchie van de inhoud op de pagina weer.
+
+  - Oriëntatiepunten zoals navigatie, main content en footer zijn duidelijk gemarkeerd, waardoor gebruikers gemakkelijk door de pagina kunnen navigeren.
+
+  - De gebruikte landmarks zijn volgens mij grotendeels in overeenstemming met de WAI-ARIA-richtlijnen. Er waren (zoals eerder genoemd) alleen een paar roles die niet de nodige Aria attributes hadden.
 
 
 
