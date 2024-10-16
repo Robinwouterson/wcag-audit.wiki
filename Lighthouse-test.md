@@ -13,9 +13,9 @@ Oplossing: Alt-tekst toevoegen aan alle afbeeldingen.
 
 ![Screenshot 2024-10-16 080056](https://github.com/user-attachments/assets/d9e72802-4c57-4cea-81a9-b38187e18ad0)
 
--> Keyboard navigatie test: Ik heb deze test uitgevoerd door steeds op tab te drukken. Hiermee selecteer je bijv. knoppen en links. Dit werkte goed. Vervolgens heb ik op enter gedrukt om te zien of deze de control activeert, en het was geslaagd. 
+-> Keyboard navigatie test: Ik heb deze test uitgevoerd door steeds op tab te drukken. Hiermee selecteer je bijv. knoppen en links. Dit werkte goed. Vervolgens heb ik op enter gedrukt om te zien of deze de controls activeert, en het was geslaagd. 
 
--> Screen reader test
+-> Screen reader test: De website heeft een ingevouwde screen reader. Deze werkte goed.
 
 -> Interactieve elements test
 
