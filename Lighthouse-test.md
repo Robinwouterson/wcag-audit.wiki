@@ -15,7 +15,8 @@ Oplossing: Alt-tekst toevoegen aan alle afbeeldingen.
 
 -> Keyboard navigatie test: Ik heb deze test uitgevoerd door steeds op tab te drukken. Hiermee selecteer je bijv. knoppen en links. Dit werkte goed. Vervolgens heb ik op enter gedrukt om te zien of deze de controls activeert, en het was geslaagd. 
 
--> Screen reader test: De website heeft een ingevouwde screen reader. Deze werkte goed.
+-> Screen reader test: De website heeft een ingebouwde screen reader. Het inschakelen hiervan is heel eenvoudig. Het werkte goed door te klikken op de elementen (dan zie je ook een border om de elementen heen), maar het werkte helaas niet met pijltjes (rechts, links, etc.). 
+   - Een ander positief punt is dat je de screenreader eenvoudig kon pauzeren en afspelen.
 
 -> Interactieve elements test:
 
